@@ -205,6 +205,13 @@ const sites = [
     desc: "Private family reports, readable from anywhere. Password-protected.",
     status: "live",
   },
+  {
+    id: "30",
+    name: "The Lickatura Project",
+    url: "https://lickatura.netlify.app",
+    desc: "My solo albums, one bespoke world each. Open a sleeve and play the record. Noche Cubana and Off The Menu.",
+    status: "live",
+  },
 ];
 
 export default function AllMyStuff() {
