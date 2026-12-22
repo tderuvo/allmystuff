@@ -212,6 +212,13 @@ const sites = [
     desc: "My solo albums, one bespoke world each. Open a sleeve and play the record. Noche Cubana and Off The Menu.",
     status: "live",
   },
+  {
+    id: "31",
+    name: "BowlHalo",
+    url: "https://bowlhalo.netlify.app",
+    desc: "A rechargeable UV-C lid for the pet bowls you already own. Wash, cover, press. Waitlist site, with my dog as the model.",
+    status: "building",
+  },
 ];
 
 export default function AllMyStuff() {
