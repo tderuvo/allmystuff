@@ -219,6 +219,13 @@ const sites = [
     desc: "A rechargeable UV-C lid for the pet bowls you already own. Wash, cover, press. Waitlist site, with my dog as the model.",
     status: "building",
   },
+  {
+    id: "32",
+    name: "Batdojo",
+    url: "https://batdojo.netlify.app",
+    desc: "The room only you can enter. A private Vision Pro space for boards on your walls and dream objects on your desk, private jet included.",
+    status: "building",
+  },
 ];
 
 export default function AllMyStuff() {
