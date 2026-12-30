@@ -226,6 +226,13 @@ const sites = [
     desc: "The room only you can enter. A private Vision Pro space for boards on your walls and dream objects on your desk, private jet included.",
     status: "building",
   },
+  {
+    id: "33",
+    name: "Hear This Wall",
+    url: "https://hearthiswall.netlify.app",
+    desc: "Local music, hung in local places. Frame a record, put a small code in the corner, and when someone asks what's playing, point at the wall.",
+    status: "building",
+  },
 ];
 
 export default function AllMyStuff() {
