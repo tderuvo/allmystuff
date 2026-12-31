@@ -233,6 +233,13 @@ const sites = [
     desc: "Local music, hung in local places. Frame a record, put a small code in the corner, and when someone asks what's playing, point at the wall.",
     status: "building",
   },
+  {
+    id: "34",
+    name: "Casa Deruvius",
+    url: "https://casaderuvius.netlify.app",
+    desc: "A home renovation, one room at a time. Stand in each room in 3D, flip from before to the next phase, and keep a running total.",
+    status: "building",
+  },
 ];
 
 export default function AllMyStuff() {
